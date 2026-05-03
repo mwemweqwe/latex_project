@@ -1,0 +1,58 @@
+\documentclass[a4paper,12pt]{book}
+\usepackage[T2A]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english,russian]{babel}
+\usepackage[a4paper, left=2cm, right=2cm, top=2cm, bottom=2cm]{geometry}
+
+% Отключаем пустые страницы
+\renewcommand{\cleardoublepage}{}
+\renewcommand{\clearpage}{}
+
+\setlength{\parindent}{1.25cm}
+\setlength{\parskip}{0.7\baselineskip}
+
+\begin{document}
+
+% ЗАГОЛОВОК СБОРНИКА
+\begin{center}
+{\Large\bfseries ИЗБРАННЫЕ ПРОИЗВЕДЕНИЯ}
+
+\vspace{0.3cm}
+{\large ДАНИИЛ ХАРМС}
+\end{center}
+
+\vspace{1cm}
+
+% ===== РАССКАЗ 1 =====
+\newpage
+\begin{center}
+{\bfseries ОХОТНИКИ}
+\end{center}
+
+\input{hunters}
+
+\begin{center}
+* * *
+\end{center}
+
+% ===== РАССКАЗ 2 =====
+\newpage
+\begin{center}
+{\bfseries ИСТОРИЧЕСКИЙ ЭПИЗОД}
+\end{center}
+
+\input{historical_episode}
+
+\begin{center}
+* * *
+\end{center}
+
+% ===== РАССКАЗ 3 =====
+\newpage
+\begin{center}
+{\bfseries ИВАН ТОПОРЫШКИН}
+\end{center}
+
+\input{ivan_toporyshkin}
+
+\end{document}
